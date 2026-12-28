@@ -6,7 +6,7 @@ A team handbook covering 58 browser extensions for **Chromium** and **Firefox**,
 |---|---|
 | Version | 2.0 |
 | Last updated | 28 December 2026 |
-| Owner | [Name or team] |
+| Owner | loxray303 |
 | Review cycle | Every 3 months |
 | Audience | Bug bounty hunters, pentesters, AppSec, SOC and IT teams |
 | Chromium browsers | Chrome, Edge, Brave, Opera and Vivaldi |
@@ -502,7 +502,7 @@ Record any exception with an owner, a reason and an expiry date.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| 2.0 | 28 December 2026 | Added team operations, SOC tools and browser policies | [Name] |
+| 2.0 | 28 December 2026 | Added team operations, SOC tools and browser policies | loxray303 |
 
 ---
 
